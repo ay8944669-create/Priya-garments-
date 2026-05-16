@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>प्रिया रेडिमेड गारमेन्ट्स – Patna</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800;900&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#c0392b;--red2:#e74c3c;--yellow:#f5c518;--yellow2:#ffd54f;
+  --navy:#1a1a2e;--blue:#16213e;--blue2:#0f3460;
+  --green:#25D366;--white:#fff;--cream:#fffdf5;
+  --gold:#f39c12;--light:#fff8e1;--border:#f0d080;
+  --text:#1a1a1a;--textm:#555;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Hind',sans-serif;background:var(--cream);color:var(--text);overflow-x:hidden;}
+
+/* ══ NAVBAR ══ */
+nav{
+  background:var(--navy);padding:0 20px;
+  display:flex;align-items:center;justify-content:space-between;
+  position:sticky;top:0;z-index:300;min-height:60px;
+  box-shadow:0 3px 20px rgba(0,0,0,0.4);
+}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;}
+.logo-icon{
+  width:38px;height:38px;
+  background:linear-gradient(135deg,var(--yellow),var(--gold));
+  border-radius:9px;display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;flex-shrink:0;
+}
+.logo-txt h1{font-family:'Baloo 2',cursive;color:#fff;font-size:1rem;font-weight:800;line-height:1.1;}
+.logo-txt p{color:var(--yellow2);font-size:0.6rem;font-weight:600;letter-spacing:1px;}
+.nav-call{display:flex;align-items:center;gap:10px;}
+.nav-phone{color:var(--yellow);font-size:0.8rem;font-weight:600;display:flex;align-items:center;gap:5px;}
+.btn-wa-sm{
+  background:var(--green);color:#fff;border:none;border-radius:50px;
+  padding:8px 16px;font-size:0.8rem;font-weight:700;
+  display:flex;align-items:center;gap:6px;
+  text-decoration:none;font-family:'Hind',sans-serif;
+  transition:transform .2s,box-shadow .2s;white-space:nowrap;
+}
+.btn-wa-sm:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(37,211,102,.4);}
+
+/* ══ HERO BANNER ══ */
+.hero{
+  background:linear-gradient(160deg,#1a0a00 0%,#7b1010 25%,#c0392b 55%,#e8472a 80%,#ff6b00 100%);
+  position:relative;overflow:hidden;padding:64px 20px 54px;text-align:center;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,0.055) 1.5px,transparent 1.5px);
+  background-size:28px 28px;
+}
+.hero-glow{
+  position:absolute;top:-30%;left:50%;transform:translateX(-50%);
+  width:700px;height:400px;
+  background:radial-gradient(ellipse,rgba(255,213,79,0.15) 0%,transparent 65%);
+  pointer-events:none;
+}
+.hc-wrap{position:absolute;inset:0;pointer-events:none;overflow:hidden;}
+.hc{position:absolute;border-radius:50%;border:1.5px solid rgba(255,255,255,0.09);}
+.hc1{width:340px;height:340px;top:-120px;right:-80px;animation:hcpulse 9s ease-in-out infinite;}
+.hc2{width:220px;height:220px;bottom:-70px;left:-60px;animation:hcpulse 11s ease-in-out infinite 2s;}
+.hc3{width:130px;height:130px;top:35%;left:6%;animation:hcpulse 7s ease-in-out infinite 1s;}
+@keyframes hcpulse{0%,100%{transform:scale(1);}50%{transform:scale(1.08);}}
+
+.hero-inner{position:relative;z-index:2;max-width:720px;margin:0 auto;}
+
+.hero-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,213,79,0.18);border:1px solid rgba(255,213,79,0.5);
+  color:var(--yellow2);border-radius:50px;
+  padding:7px 18px;font-size:0.72rem;font-weight:700;
+  letter-spacing:2px;text-transform:uppercase;margin-bottom:18px;
+}
+.hero-pill .dot{width:7px;height:7px;background:var(--yellow);border-radius:50%;animation:blink 1.4s ease infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:.25;}}
+
+.hero-tagline-sm{
+  color:rgba(255,255,255,0.55);font-size:0.82rem;letter-spacing:3px;
+  text-transform:uppercase;margin-bottom:10px;font-weight:500;
+}
+.hero-tagline-sm b{color:var(--yellow2);}
+
+.hero-name{
+  font-family:'Baloo 2',cursive;
+  font-size:clamp(2.3rem,8vw,4rem);
+  font-weight:900;color:#fff;line-height:1.05;margin-bottom:8px;
+  text-shadow:0 4px 20px rgba(0,0,0,0.35);
+}
+.hero-name .gold-text{
+  background:linear-gradient(90deg,#ffd54f,#ffe082,#fff);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+
+.hero-sub{
+  font-family:'Baloo 2',cursive;color:rgba(255,255,255,0.82);
+  font-size:clamp(0.95rem,2.5vw,1.2rem);font-weight:600;margin-bottom:26px;
+}
+
+/* Dress badges strip */
+.dress-strip{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:28px;}
+.ds-badge{
+  background:rgba(255,255,255,0.13);border:1px solid rgba(255,255,255,0.22);
+  border-radius:12px;padding:10px 14px;
+  display:flex;align-items:center;gap:8px;backdrop-filter:blur(8px);
+  transition:transform .2s,background .2s;
+}
+.ds-badge:hover{transform:translateY(-3px);background:rgba(255,255,255,0.22);}
+.ds-icon{font-size:1.3rem;}
+.ds-txt strong{display:block;color:#fff;font-size:0.8rem;font-weight:700;}
+.ds-txt small{color:rgba(255,255,255,0.5);font-size:0.67rem;}
+
+.hero-btns{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:32px;}
+.btn-gold{
+  background:linear-gradient(135deg,var(--yellow),var(--gold));
+  color:#1a0a00;border:none;border-radius:50px;
+  padding:15px 30px;font-size:0.95rem;font-weight:800;
+  cursor:pointer;font-family:'Hind',sans-serif;
+  text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+  box-shadow:0 6px 24px rgba(243,156,18,.5);
+  transition:transform .2s,box-shadow .2s;
+}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(243,156,18,.55);}
+.btn-ghost{
+  background:rgba(255,255,255,0.12);color:#fff;
+  border:1.5px solid rgba(255,255,255,0.3);border-radius:50px;
+  padding:14px 26px;font-size:0.9rem;font-weight:600;
+  cursor:pointer;font-family:'Hind',sans-serif;
+  text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+  backdrop-filter:blur(8px);transition:all .2s;
+}
+.btn-ghost:hover{background:rgba(255,255,255,0.22);border-color:var(--yellow);}
+
+/* Address bar */
+.addr-bar{
+  background:rgba(0,0,0,0.38);border:1px solid rgba(255,255,255,0.14);
+  border-radius:14px;padding:14px 20px;
+  display:inline-flex;align-items:center;gap:16px;
+  backdrop-filter:blur(10px);flex-wrap:wrap;justify-content:center;
+}
+.ab-item{display:flex;align-items:center;gap:7px;color:rgba(255,255,255,0.72);font-size:0.78rem;}
+.ab-item em{color:var(--yellow2);font-style:normal;font-size:1rem;}
+.ab-sep{color:rgba(255,255,255,0.2);}
+
+/* ══ STATS ══ */
+.stats{
+  background:var(--navy);display:flex;flex-wrap:wrap;
+  justify-content:center;border-bottom:4px solid var(--yellow);
+}
+.si{flex:1;min-width:110px;padding:16px 8px;text-align:center;border-right:1px solid rgba(255,255,255,0.07);}
+.si:last-child{border-right:none;}
+.si-n{font-family:'Baloo 2',cursive;font-size:1.5rem;font-weight:900;color:var(--yellow);line-height:1;}
+.si-l{color:rgba(255,255,255,0.55);font-size:0.7rem;margin-top:3px;}
+
+/* ══ SECTION BASE ══ */
+section{padding:52px 20px;}
+.sec-in{max-width:1000px;margin:0 auto;}
+.sec-tag{
+  display:inline-block;background:rgba(192,57,43,0.1);color:var(--red);
+  border-radius:50px;padding:5px 14px;font-size:0.7rem;font-weight:700;
+  letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px;
+}
+.sec-h{font-family:'Baloo 2',cursive;font-size:clamp(1.5rem,4vw,2.1rem);font-weight:900;color:var(--blue2);margin-bottom:8px;}
+.sec-p{color:var(--textm);font-size:0.9rem;line-height:1.65;margin-bottom:30px;max-width:520px;}
+
+/* ══ DRESS CARDS ══ */
+.dress-sec{background:#fff;}
+.dress-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;}
+.d-card{border-radius:18px;overflow:hidden;box-shadow:0 5px 22px rgba(0,0,0,0.09);transition:transform .25s,box-shadow .25s;}
+.d-card:hover{transform:translateY(-6px);box-shadow:0 14px 36px rgba(0,0,0,0.14);}
+.d-img{height:140px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;}
+.d-img::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,0.045) 0px,rgba(255,255,255,0.045) 2px,transparent 2px,transparent 12px);}
+.di-b{background:linear-gradient(135deg,#1340a0,#3b82f6);}
+.di-n{background:linear-gradient(135deg,#1a1a2e,#0f3460);}
+.di-r{background:linear-gradient(135deg,#c0392b,#e74c3c);}
+.di-g{background:linear-gradient(135deg,#1a7a45,#27ae60);}
+.di-o{background:linear-gradient(135deg,#a05000,#f39c12);}
+.di-m{background:linear-gradient(135deg,#6b1a1a,#c0392b);}
+.d-emoji{font-size:3.6rem;position:relative;z-index:1;filter:drop-shadow(0 4px 10px rgba(0,0,0,0.2));}
+.d-info{background:#fff;padding:13px 15px;border:1px solid #f0e0d0;border-top:none;border-radius:0 0 18px 18px;}
+.d-info h3{font-family:'Baloo 2',cursive;font-size:0.95rem;font-weight:800;color:var(--blue2);margin-bottom:3px;}
+.d-info p{color:var(--textm);font-size:0.73rem;line-height:1.45;}
+.d-price{margin-top:7px;display:inline-block;background:#fff8e1;border:1px solid var(--yellow);color:var(--gold);font-weight:800;font-size:0.78rem;border-radius:50px;padding:3px 11px;font-family:'Baloo 2',cursive;}
+
+/* ══ SCHOOL TABLE ══ */
+.tbl-sec{background:var(--light);}
+.tbl-box{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(192,57,43,0.11);overflow-x:auto;}
+table{width:100%;border-collapse:collapse;min-width:500px;}
+thead{background:linear-gradient(135deg,var(--blue2),var(--navy));}
+thead th{padding:15px 18px;color:#fff;font-weight:600;font-size:0.81rem;letter-spacing:.4px;text-align:left;}
+.th-y{color:var(--yellow2);}
+tbody tr{border-bottom:1px solid #f5e8c0;transition:background .18s;}
+tbody tr:last-child{border-bottom:none;}
+tbody tr:hover{background:#fffbee;}
+tbody td{padding:13px 18px;font-size:0.86rem;vertical-align:middle;}
+.sc{display:flex;align-items:center;gap:9px;}
+.sc-ico{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:0.9rem;flex-shrink:0;}
+.ic-r{background:#fde8e8;}.ic-b{background:#e3ecff;}.ic-g{background:#e0f7ec;}
+.ic-o{background:#fff0e0;}.ic-p{background:#f3e8ff;}.ic-t{background:#e0f5f5;}
+.sc-nm{font-weight:700;color:var(--blue2);font-size:0.86rem;}
+.sc-dt{color:var(--textm);font-size:0.7rem;margin-top:1px;}
+.bdg{display:inline-flex;align-items:center;gap:5px;border-radius:50px;padding:4px 12px;font-size:0.76rem;font-weight:700;white-space:nowrap;}
+.by{background:#e0f7ec;color:#167a3c;}
+.ba{background:#e3ecff;color:#1340a0;}
+.bs{background:#fff0e0;color:#a05000;}
+.bd{width:6px;height:6px;border-radius:50%;}
+.by .bd{background:#167a3c;}.ba .bd{background:#1340a0;}.bs .bd{background:#a05000;}
+.tbl-note{margin-top:16px;padding:13px 18px;background:rgba(192,57,43,0.06);border-left:4px solid var(--yellow);border-radius:10px;font-size:0.81rem;color:var(--textm);}
+
+/* ══ USP ══ */
+.usp-sec{background:#fff;}
+.usp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;}
+.usp-c{background:var(--light);border-radius:16px;padding:22px 18px;border:1px solid var(--border);text-align:center;transition:transform .2s;}
+.usp-c:hover{transform:translateY(-4px);}
+.usp-ic{font-size:2rem;margin-bottom:9px;}
+.usp-c h4{font-family:'Baloo 2',cursive;font-size:0.98rem;font-weight:800;color:var(--blue2);margin-bottom:5px;}
+.usp-c p{font-size:0.78rem;color:var(--textm);line-height:1.5;}
+
+/* ══ STEPS ══ */
+.how-sec{background:var(--light);}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;}
+.step{text-align:center;padding:24px 16px;background:#fff;border-radius:16px;border:1px solid var(--border);}
+.step-n{width:40px;height:40px;background:linear-gradient(135deg,var(--red),var(--red2));color:#fff;border-radius:50%;font-family:'Baloo 2',cursive;font-size:1.1rem;font-weight:900;display:flex;align-items:center;justify-content:center;margin:0 auto 13px;box-shadow:0 4px 12px rgba(192,57,43,0.3);}
+.step-ic{font-size:1.7rem;display:block;margin-bottom:9px;}
+.step h4{font-family:'Baloo 2',cursive;font-size:0.96rem;font-weight:800;color:var(--blue2);margin-bottom:5px;}
+.step p{font-size:0.76rem;color:var(--textm);line-height:1.5;}
+
+/* ══ CTA ══ */
+.cta-sec{background:linear-gradient(135deg,var(--navy),var(--blue2));text-align:center;padding:64px 20px;}
+.cta-sec .sec-tag{background:rgba(255,255,255,0.12);color:var(--yellow2);}
+.cta-sec h2{font-family:'Baloo 2',cursive;font-size:clamp(1.6rem,4vw,2.3rem);font-weight:900;color:#fff;margin-bottom:10px;}
+.cta-sec p{color:rgba(255,255,255,0.62);margin-bottom:26px;font-size:0.93rem;line-height:1.65;}
+.btn-wa-big{
+  display:inline-flex;align-items:center;gap:12px;
+  background:var(--green);color:#fff;border:none;border-radius:50px;
+  padding:17px 36px;font-size:1.05rem;font-weight:800;
+  cursor:pointer;font-family:'Hind',sans-serif;text-decoration:none;
+  box-shadow:0 8px 28px rgba(37,211,102,0.4);transition:transform .2s,box-shadow .2s;
+}
+.btn-wa-big:hover{transform:translateY(-3px);box-shadow:0 14px 36px rgba(37,211,102,0.5);}
+.cta-phones{margin-top:20px;display:flex;justify-content:center;gap:16px;flex-wrap:wrap;}
+.cta-ph{color:var(--yellow2);font-size:0.87rem;font-weight:600;display:flex;align-items:center;gap:6px;text-decoration:none;}
+.cta-ph:hover{color:var(--yellow);}
+
+/* ══ FOOTER ══ */
+footer{background:#0a0a1a;padding:28px 20px;text-align:center;border-top:3px solid var(--yellow);}
+.ft-logo{font-family:'Baloo 2',cursive;font-size:1.2rem;font-weight:900;color:var(--yellow);margin-bottom:5px;}
+footer p{color:rgba(255,255,255,0.42);font-size:0.76rem;line-height:1.7;}
+footer a{color:var(--green);text-decoration:none;}
+
+/* ══ MOBILE ══ */
+@media(max-width:600px){
+  .nav-phone{display:none;}
+  .hero{padding:50px 16px 44px;}
+  .ds-badge:nth-child(n+4){display:none;}
+  .ab-sep{display:none;}
+  .addr-bar{gap:8px;padding:12px 14px;}
+  section{padding:42px 14px;}
+  .dress-grid{grid-template-columns:1fr 1fr;}
+  .d-img{height:115px;}
+  .d-emoji{font-size:3rem;}
+  .steps{grid-template-columns:1fr 1fr;}
+  thead th,tbody td{padding:10px 11px;font-size:0.77rem;}
+  .sc-dt{display:none;}
+  .hero-btns .btn-gold,.hero-btns .btn-ghost{padding:12px 20px;font-size:0.87rem;}
+}
+@media(max-width:360px){
+  .hero-name{font-size:2rem;}
+  .dress-grid{grid-template-columns:1fr 1fr;}
+  .steps{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#" class="logo">
+    <div class="logo-icon">🎒</div>
+    <div class="logo-txt">
+      <h1>प्रिया रेडिमेड गारमेन्ट्स</h1>
+      <p>PATNA • SCHOOL DRESS SPECIALIST</p>
+    </div>
+  </a>
+  <div class="nav-call">
+    <div class="nav-phone">📞 9304950315</div>
+    <a href="https://wa.me/919304950315?text=Namaste!%20Mujhe%20school%20dress%20chahiye." class="btn-wa-sm" target="_blank">
+      💬 WhatsApp Order
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-glow"></div>
+  <div class="hc-wrap"><div class="hc hc1"></div><div class="hc hc2"></div><div class="hc hc3"></div></div>
+  <div class="hero-inner">
+    <div class="hero-pill"><span class="dot"></span> || जय माता दी || &nbsp; एक दाम!</div>
+    <p class="hero-tagline-sm">थोक एवं खुदरा विक्रेता &nbsp;•&nbsp; <b>Patna-20</b></p>
+    <h1 class="hero-name">
+      <span class="gold-text">प्रिया रेडिमेड</span><br>गारमेन्ट्स
+    </h1>
+    <p class="hero-sub">School Dress · T-Shirt · Fancy Kapda — Sab Ek Jagah!</p>
+
+    <div class="dress-strip">
+      <div class="ds-badge"><div class="ds-icon">👔</div><div class="ds-txt"><strong>School Uniform</strong><small>Full Set</small></div></div>
+      <div class="ds-badge"><div class="ds-icon">🏃</div><div class="ds-txt"><strong>PT Dress</strong><small>Track & Sports</small></div></div>
+      <div class="ds-badge"><div class="ds-icon">🧥</div><div class="ds-txt"><strong>Winter Dress</strong><small>Sweater & Blazer</small></div></div>
+      <div class="ds-badge"><div class="ds-icon">✂️</div><div class="ds-txt"><strong>Silai Bhi</strong><small>Dress Banakar</small></div></div>
+    </div>
+
+    <div class="hero-btns">
+      <a href="https://wa.me/919304950315?text=Namaste%20Priya%20Garments!%20Mujhe%20school%20dress%20chahiye." class="btn-gold" target="_blank">
+        💬 WhatsApp Par Order Karo
+      </a>
+      <a href="#schools" class="btn-ghost">🏫 Schools Dekho</a>
+    </div>
+
+    <div class="addr-bar">
+      <div class="ab-item"><em>📍</em> Ram Govind Singh Path, Sipara Pul, JP Nagar, Patna-20</div>
+      <div class="ab-sep">|</div>
+      <div class="ab-item"><em>📞</em> 9304950315 / 7050484020</div>
+    </div>
+  </div>
+</div>
+
+<!-- STATS STRIP -->
+<div class="stats">
+  <div class="si"><div class="si-n">20+</div><div class="si-l">Schools Available</div></div>
+  <div class="si"><div class="si-n">✂️ Bhi</div><div class="si-l">Dress Banate Hain</div></div>
+  <div class="si"><div class="si-n">Thok</div><div class="si-l">Wholesale Bhi</div></div>
+  <div class="si"><div class="si-n">Fast</div><div class="si-l">WhatsApp Order</div></div>
+</div>
+
+<!-- DRESS CARDS -->
+<section class="dress-sec">
+  <div class="sec-in">
+    <div class="sec-tag">👕 Dress Collection</div>
+    <h2 class="sec-h">Hamare Paas Kya Kya Milta Hai?</h2>
+    <p class="sec-p">School uniform se lekar PT dress aur fancy kapda tak — sab uchit mulya par.</p>
+    <div class="dress-grid">
+      <div class="d-card"><div class="d-img di-b"><div class="d-emoji">👔</div></div><div class="d-info"><h3>School Shirt</h3><p>White, light blue — sabhi sizes, sabhi schools</p><div class="d-price">Uchit Mulya</div></div></div>
+      <div class="d-card"><div class="d-img di-n"><div class="d-emoji">👖</div></div><div class="d-info"><h3>Pant / Skirt</h3><p>Navy, grey, black — school color ke hisaab se</p><div class="d-price">Uchit Mulya</div></div></div>
+      <div class="d-card"><div class="d-img di-r"><div class="d-emoji">🏃</div></div><div class="d-info"><h3>PT Dress</h3><p>Track pant, T-shirt, sports shorts</p><div class="d-price">Uchit Mulya</div></div></div>
+      <div class="d-card"><div class="d-img di-g"><div class="d-emoji">🧥</div></div><div class="d-info"><h3>Winter Uniform</h3><p>Sweater, blazer — school color mein</p><div class="d-price">Uchit Mulya</div></div></div>
+      <div class="d-card"><div class="d-img di-o"><div class="d-emoji">👗</div></div><div class="d-info"><h3>Fancy Kapda</h3><p>T-shirts, fancy dress — events ke liye</p><div class="d-price">Uchit Mulya</div></div></div>
+      <div class="d-card"><div class="d-img di-m"><div class="d-emoji">✂️</div></div><div class="d-info"><h3>Dress Silai Bhi</h3><p>Yahan school dress banakar bhi diya jata hai!</p><div class="d-price">Order Par</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHOOL TABLE -->
+<section class="tbl-sec" id="schools">
+  <div class="sec-in">
+    <div class="sec-tag">🏫 School List</div>
+    <h2 class="sec-h">Kaunsi School Ki Dress Milti Hai?</h2>
+    <p class="sec-p">Patna ke sabhi major schools ki dress available — apni school dhundho!</p>
+    <div class="tbl-box">
+      <table>
+        <thead><tr>
+          <th>🏫 School Ka Naam</th>
+          <th class="th-y">Sara Dress?</th>
+          <th class="th-y">PT Dress</th>
+          <th class="th-y">Single Piece</th>
+        </tr></thead>
+        <tbody>
+          <tr><td><div class="sc"><div class="sc-ico ic-b">🎓</div><div><div class="sc-nm">St. Carens School</div><div class="sc-dt">Patna</div></div></div></td><td><span class="bdg by"><span class="bd"></span>Milta Hai</span></td><td><span class="bdg ba"><span class="bd"></span>Available</span></td><td><span class="bdg bs"><span class="bd"></span>Available</span></td></tr>
+          <tr><td><div class="sc"><div class="sc-ico ic-g">🎓</div><div><div class="sc-nm">Ishan School</div><div class="sc-dt">Patna</div></div></div></td><td><span class="bdg by"><span class="bd"></span>Milta Hai</span></td><td><span class="bdg ba"><span class="bd"></span>Available</span></td><td><span class="bdg bs"><span class="bd"></span>Available</span></td></tr>
+          <tr><td><div class="sc"><div class="sc-ico ic-r">🎓</div><div><div class="sc-nm">P.C.S. School</div><div class="sc-dt">Patna</div></div></div></td><td><span class="bdg by"><span class="bd"></span>Milta Hai</span></td><td><span class="bdg ba"><span class="bd"></span>Available</span></td><td><span class="bdg bs"><span class="bd"></span>Available</span></td></tr>
+          <tr><td><div class="sc"><div class="sc-ico ic-o">🎓</div><div><div class="sc-nm">Don Bosco School</div><div class="sc-dt">Patna</div></div></div></td><td><span class="bdg by"><span class="bd"></span>Milta Hai</span></td><td><span class="bdg ba"><span class="bd"></span>Available</span></td><td><span class="bdg bs"><span class="bd"></span>Available</span></td></tr>
+          <tr><td><div class="sc"><div class="sc-ico ic-p">🎓</div><div><div class="sc-nm">Yuvan School</div><div class="sc-dt">Patna</div></div></div></td><td><span class="bdg by"><span class="bd"></span>Milta Hai</span></td><td><span class="bdg ba"><span class="bd"></span>Available</span></td><td><span class="bdg bs"><span class="bd"></span>Available</span></td></tr>
+          <tr><td><div class="sc"><div class="sc-ico ic-t">🏫</div><div><div class="sc-nm">Patna Ke Sabhi Schools</div><div class="sc-dt">Aur bhi schools</div></div></div></td><td><span class="bdg by"><span class="bd"></span>Milta Hai</span></td><td><span class="bdg ba"><span class="bd"></span>Available</span></td><td><span class="bdg bs"><span class="bd"></span>Available</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="tbl-note">💡 <strong>Aapki school list mein nahi?</strong> WhatsApp par school ka naam bhejo — hum check karke batayenge! Dress banakar bhi diya jata hai ✂️</div>
+  </div>
+</section>
+
+<!-- USP -->
+<section class="usp-sec">
+  <div class="sec-in">
+    <div class="sec-tag">⭐ Kyun Chunein?</div>
+    <h2 class="sec-h">Priya Garments Kyon Best Hai?</h2>
+    <p class="sec-p">Patna ki sabse trusted school dress dukaan.</p>
+    <div class="usp-grid">
+      <div class="usp-c"><div class="usp-ic">🏫</div><h4>Sabhi Schools</h4><p>Patna ke sabhi major schools ki dress ek hi jagah</p></div>
+      <div class="usp-c"><div class="usp-ic">💰</div><h4>Ek Daam – Best Rate</h4><p>Fixed price, koi bargaining nahi, seedha best rate</p></div>
+      <div class="usp-c"><div class="usp-ic">✂️</div><h4>Dress Silai Bhi</h4><p>School dress yahan banakar bhi diya jata hai</p></div>
+      <div class="usp-c"><div class="usp-ic">📦</div><h4>Thok & Phutkar</h4><p>Wholesale aur retail dono ke liye available</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO ORDER -->
+<section class="how-sec">
+  <div class="sec-in">
+    <div class="sec-tag">📲 Order Kaise Karein</div>
+    <h2 class="sec-h">3 Aasaan Steps Mein Order Karo</h2>
+    <p class="sec-p">Sirf WhatsApp karo — hum sambhal lenge!</p>
+    <div class="steps">
+      <div class="step"><div class="step-n">1</div><span class="step-ic">🏫</span><h4>School Batao</h4><p>WhatsApp par school ka naam aur class bhejo</p></div>
+      <div class="step"><div class="step-n">2</div><span class="step-ic">📏</span><h4>Size Batao</h4><p>Bacche ki height ya umar batao — sahi size milega</p></div>
+      <div class="step"><div class="step-n">3</div><span class="step-ic">✅</span><h4>Dress Lo!</h4><p>Dukaan aakar ya order dekar dress le jao</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" id="order">
+  <div class="sec-tag">💬 Abhi Contact Karo</div>
+  <h2>School Dress Chahiye? Abhi Order Karo!</h2>
+  <p>Seedha WhatsApp par message karo — hum turant jawab denge.<br>Ram Govind Singh Path, Sipara Pul, JP Nagar, Patna-20</p>
+  <a href="https://wa.me/919304950315?text=Namaste%20Priya%20Garments!%20Mujhe%20school%20dress%20chahiye." class="btn-wa-big" target="_blank">
+    💬 WhatsApp Par Message Karo
+  </a>
+  <div class="cta-phones">
+    <a href="tel:9304950315" class="cta-ph">📞 9304950315</a>
+    <a href="tel:7050484020" class="cta-ph">📞 7050484020</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-logo">🎒 प्रिया रेडिमेड गारमेन्ट्स</div>
+  <p>थोक एवं खुदरा विक्रेता | School Dress Specialist, Patna</p>
+  <p style="margin-top:8px;">📍 राम गोविन्द सिंह पथ, सिपारा पुल, जय प्रकाश नगर, पटना-20<br>
+  📞 <a href="tel:9304950315">9304950315</a> &nbsp;|&nbsp; <a href="tel:7050484020">7050484020</a></p>
+</footer>
+
+</body>
+</html>
